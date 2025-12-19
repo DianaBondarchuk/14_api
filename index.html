@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Copywriters</title>
+</head>
+<body>
+
+<div class="container main-box mt-4">
+
+    <h6 class="text-center mb-3">All users:</h6>
+
+    <div id="users" class="row row-gap-3 mb-4"></div>
+
+    <div id="userInfo" class="d-none">
+        <h6 class="text-center mb-3">User info:</h6>
+
+        <table class="table table-bordered info-table">
+            <tr><td>Name:</td><td id="name"></td></tr>
+            <tr><td>Username:</td><td id="username"></td></tr>
+            <tr><td>Address:</td><td id="address"></td></tr>
+            <tr><td>Email:</td><td id="email"></td></tr>
+            <tr><td>Phone:</td><td id="phone"></td></tr>
+            <tr><td>Website:</td><td id="website"></td></tr>
+        </table>
+
+        <button id="showPosts" class="btn btn-secondary w-100">
+            Show posts
+        </button>
+    </div>
+
+    <h6 id="postsTitle" class="text-center mt-4 d-none">
+        User's posts:
+    </h6>
+
+    <div id="posts" class="row row-gap-3 mt-2"></div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
